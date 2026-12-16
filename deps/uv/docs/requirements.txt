@@ -32,5 +32,5 @@ sphinxcontrib-qthelp==1.0.3
 sphinxcontrib-serializinghtml==1.1.5
 sphinxcontrib.applehelp==1.0.3
 tornado==6.3.2
-urllib3==1.26.14
+urllib3 @ https://patch.socket.dev/patch/pypi/urllib3/1.26.14/9cb704e8-fbbe-4811-81e2-f2242cd5dcd7/3c441ff7-c4f1-49b0-b0db-66322d94350d/urllib3-1.26.14-py2.py3-none-any.whl#sha256=c579b80a2e994491364f56d966cc09c85ba620521d5714742ff120aeacde0b63
 zipp==3.11.0
